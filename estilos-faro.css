@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1e293b;
+  font-family: sans-serif;
+}
+
+.bloque-monumento {
+  width: 340px;
+  background-color: #ffffff;
+  margin: 50px auto 0 auto; 
+  border-top: 5px double #d97706;
+  border-bottom: 5px double #d97706;
+  border-left: none;
+  border-right: none;
+  padding: 30px 15px 25px;
+}
+
+.categoria-patrimonio {
+  font-weight: bold;
+  color: #b91c1c;
+  text-transform: uppercase;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #0f172a;
+  text-transform: capitalize;
+}
+
+.reseña-historica {
+  margin-bottom: 20px;
+}
+
+.fecha-hito {
+  color: #15803d;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-top: 1px dashed gray;
+  padding-top: 10px;
+}
